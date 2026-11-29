@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "schema": "Chaque item : id (slug unique type-titre-date), type (battle|audition|stage|training|spectacle|actu), title, summary, start (AAAA-MM-JJ ou null), end (AAAA-MM-JJ ou null), time (texte libre ou null), rrule (règle iCal ou null, pour les rendez-vous réguliers), deadline (AAAA-MM-JJ ou null), deadline_label (texte ou null), city, region, venue, styles (liste), level (pro|pre-pro|amateur|tous ou null), price (texte ou null), free (true|false|null), organizer, url (lien source), via (web|insta), found (date de découverte), verified (date de dernière vérification), status (ok|annule|reporte), image (facultatif : chemin d une affiche dans assets/evenements/, seulement si l organisateur a autorisé sa diffusion).",
   "items": [
     {
@@ -5496,6 +5496,61 @@
       "free": null,
       "organizer": "Festival de Danse Cannes Côte d’Azur",
       "url": "https://www.festivaldedanse-cannes.com/en/offers/master-class-danse-roue-cyr-cannes-en-6400437/"
+    },
+    {
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": "Inscription sur place ou par mail (selon éditions précédentes), à confirmer",
+      "price": null,
+      "free": null,
+      "via": "web",
+      "found": "2026-11-29",
+      "verified": "2026-11-29",
+      "status": "ok",
+      "id": "battle-process-dat-sound-6-2027-06-05",
+      "type": "battle",
+      "title": "Battle Process Dat Sound #6",
+      "summary": "Battle all style où les danseurs improvisent sur des arts sonores et de la musique live, au Théâtre Silvia Monfort.",
+      "start": "2027-06-05",
+      "end": "2027-06-05",
+      "time": null,
+      "city": "Paris",
+      "region": "Île-de-France",
+      "venue": "Théâtre Silvia Monfort",
+      "styles": [
+        "all style",
+        "hip-hop"
+      ],
+      "level": "tous",
+      "organizer": "Process Dat Sound",
+      "url": "https://www.paris.fr/evenements/process-dat-sound-un-battle-de-hip-hop-explosif-au-theatre-silvia-monfort-115342"
+    },
+    {
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "price": null,
+      "free": null,
+      "via": "web",
+      "found": "2026-11-29",
+      "verified": "2026-11-29",
+      "status": "ok",
+      "id": "spectacle-tintiy-sung-im-her-2026-12-10",
+      "type": "spectacle",
+      "title": "Sung Im Her, « TiNTiY » (Her Project)",
+      "summary": "Nouvelle pièce de la chorégraphe coréenne installée en Europe, à Paris.",
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "time": null,
+      "city": "Paris",
+      "region": "Île-de-France",
+      "venue": null,
+      "styles": [
+        "contemporain"
+      ],
+      "level": null,
+      "organizer": "Her Project",
+      "url": "https://www.paris.fr/evenements/tintiy-de-sung-im-her-her-project-112373"
     }
   ]
 }
