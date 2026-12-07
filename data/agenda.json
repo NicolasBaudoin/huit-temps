@@ -6646,33 +6646,6 @@
       "status": "ok"
     },
     {
-      "id": "stage-tanztage-wien-winter-intensive-2027",
-      "type": "stage",
-      "title": "Tanztage Wien, Winter Intensive 2027",
-      "summary": "Trois mois « train, create, perform » pour danseurs contemporains indépendants, de janvier à avril à Vienne.",
-      "start": "2027-01-11",
-      "end": "2027-04-30",
-      "time": null,
-      "rrule": null,
-      "deadline": null,
-      "deadline_label": null,
-      "city": "Vienne",
-      "region": "International",
-      "venue": null,
-      "styles": [
-        "contemporain"
-      ],
-      "level": "pro",
-      "price": null,
-      "free": null,
-      "organizer": "Tanztage Wien",
-      "url": "https://au-di-tions.com/tanztage-wien-winter-intensive-2027/",
-      "via": "web",
-      "found": "2026-12-07",
-      "verified": "2026-12-07",
-      "status": "ok"
-    },
-    {
       "id": "audition-ballet-idaho-2027-02-27",
       "type": "audition",
       "title": "Ballet Idaho, open call saison 2027/28",
