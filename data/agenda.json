@@ -2107,7 +2107,7 @@
       "deadline_label": null,
       "via": "web",
       "found": "2026-10-25",
-      "verified": "2026-12-08",
+      "verified": "2026-12-13",
       "status": "ok",
       "id": "spectacle-lac-des-cygnes-opera-bordeaux-2026-12-09",
       "type": "spectacle",
@@ -7812,6 +7812,33 @@
       "verified": "2026-12-13",
       "status": "ok",
       "id": "battle-world-step-contest-coignieres-2027-03-13"
+    },
+    {
+      "type": "spectacle",
+      "title": "Hofesh Shechter, « Grand Finale »",
+      "summary": "Retour de « Grand Finale » au Théâtre de la Ville, dix ans après sa première parisienne. 1h45.",
+      "start": "2027-01-02",
+      "end": "2027-01-17",
+      "time": null,
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "city": "Paris",
+      "region": "Île-de-France",
+      "venue": "Théâtre de la Ville – Sarah Bernhardt",
+      "styles": [
+        "contemporain"
+      ],
+      "level": null,
+      "price": "7 à 51 €",
+      "free": false,
+      "organizer": "Théâtre de la Ville",
+      "url": "https://www.paris.fr/evenements/hofesh-schechter-grande-finale-116521",
+      "via": "web",
+      "found": "2026-12-13",
+      "verified": "2026-12-13",
+      "status": "ok",
+      "id": "spectacle-hofesh-shechter-grand-finale-2027-01-02"
     }
   ]
 }
