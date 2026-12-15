@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-14",
+  "updated": "2026-12-15",
   "schema": "Chaque item : id (slug unique type-titre-date), type (battle|audition|stage|training|spectacle|actu), title, summary, start (AAAA-MM-JJ ou null), end (AAAA-MM-JJ ou null), time (texte libre ou null), rrule (règle iCal ou null, pour les rendez-vous réguliers), deadline (AAAA-MM-JJ ou null), deadline_label (texte ou null), city, region, venue, styles (liste), level (pro|pre-pro|amateur|tous ou null), price (texte ou null), free (true|false|null), organizer, url (lien source), via (web|insta), found (date de découverte), verified (date de dernière vérification), status (ok|annule|reporte), image (facultatif : chemin d une affiche dans assets/evenements/, seulement si l organisateur a autorisé sa diffusion).",
   "items": [
     {
@@ -2426,11 +2426,11 @@
     },
     {
       "rrule": null,
-      "deadline": null,
-      "deadline_label": null,
+      "deadline": "2027-01-31",
+      "deadline_label": "Code STAGEHIVER27 (-10 %)",
       "via": "insta",
       "found": "2026-10-29",
-      "verified": "2026-10-29",
+      "verified": "2026-12-15",
       "status": "ok",
       "end": "2027-02-17",
       "time": null,
@@ -2439,15 +2439,21 @@
       "level": "tous",
       "id": "stage-hiver-centre-james-carles-2027-02-13",
       "type": "stage",
-      "title": "Stage d'hiver, Centre James Carlès",
-      "summary": "Prochain stage du CCJC annoncé après Move ! : programme non précisé.",
+      "title": "The World Dance Camp (stage d'hiver), Centre James Carlès",
+      "summary": "Du 13 au 17 février 2027 : contemporain (Cie Komoco, Cie Akram Khan, RESET), modern, street jazz (Bo Park), lyrical jazz, hip-hop commercial (Layo Leyre), afrodance/amapiano, urban dancehall, classique, Kids Camp. Code STAGEHIVER27 : -10 % jusqu'au 31 janvier 2027 (hors cartes à l'unité et formule Approfondissement). Inscriptions via le lien en bio.",
       "start": "2027-02-13",
       "city": "Toulouse",
       "region": "Occitanie",
       "venue": "Centre Chorégraphique James Carlès",
-      "styles": [],
+      "styles": [
+        "contemporain",
+        "street jazz",
+        "hip-hop",
+        "modern",
+        "classique"
+      ],
       "organizer": "Centre James Carlès",
-      "url": "https://www.instagram.com/centrejamescarles/p/DfCZDoRCGLK/"
+      "url": "https://www.instagram.com/centrejamescarles/p/Dg7tFBbCJ8O/"
     },
     {
       "rrule": null,
@@ -8190,6 +8196,34 @@
       "city": "Nantes",
       "region": "Pays de la Loire",
       "url": "https://www.44dansestudio.com/event/atelier-balboa-12/"
+    },
+    {
+      "id": "audition-jd-school-industry-2027-03-15",
+      "type": "audition",
+      "title": "Auditions JD School Industry, rentrée 2027",
+      "summary": "Formation professionnelle danse (scène, tournées, télé, comédies musicales, clips). Huit sessions d'audition à Paris : 15 mars (15h-17h), 10 et 24 avril, 15 et 29 mai, 12 et 26 juin, 10 juillet (13h-15h). Inscriptions via le lien en bio.",
+      "start": "2027-03-15",
+      "end": "2027-07-10",
+      "time": "13h-15h (15h-17h le 15 mars)",
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "city": "Paris",
+      "region": "Île-de-France",
+      "venue": null,
+      "styles": [
+        "hip-hop",
+        "street"
+      ],
+      "level": "pre-pro",
+      "price": null,
+      "free": null,
+      "organizer": "JD School Industry (Juste Debout)",
+      "url": "https://www.instagram.com/jdschoolindustry/reel/Dg7wbiftADz/",
+      "via": "insta",
+      "found": "2026-12-15",
+      "verified": "2026-12-15",
+      "status": "ok"
     }
   ]
 }
