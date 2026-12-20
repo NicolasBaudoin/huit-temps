@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-19",
+  "updated": "2026-12-20",
   "schema": "Chaque item : id (slug unique type-titre-date), type (battle|audition|stage|training|spectacle|actu), title, summary, start (AAAA-MM-JJ ou null), end (AAAA-MM-JJ ou null), time (texte libre ou null), rrule (règle iCal ou null, pour les rendez-vous réguliers), deadline (AAAA-MM-JJ ou null), deadline_label (texte ou null), city, region, venue, styles (liste), level (pro|pre-pro|amateur|tous ou null), price (texte ou null), free (true|false|null), organizer, url (lien source), via (web|insta), found (date de découverte), verified (date de dernière vérification), status (ok|annule|reporte), image (facultatif : chemin d une affiche dans assets/evenements/, seulement si l organisateur a autorisé sa diffusion).",
   "items": [
     {
@@ -8342,6 +8342,87 @@
       "via": "insta",
       "found": "2026-12-19",
       "verified": "2026-12-19",
+      "status": "ok"
+    },
+    {
+      "id": "spectacle-casse-noisette-blois-2027-01-12",
+      "type": "spectacle",
+      "title": "« Casse-Noisette » en tournée à Blois",
+      "summary": "Le ballet classique de fin d'année fait étape au Jeu de Paume, à 20h.",
+      "start": "2027-01-12",
+      "end": null,
+      "time": null,
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "city": "Blois",
+      "region": "Centre-Val de Loire",
+      "venue": "Jeu de Paume",
+      "styles": [
+        "classique"
+      ],
+      "level": null,
+      "price": null,
+      "free": null,
+      "organizer": "Tournée Casse-Noisette",
+      "url": "https://www.jds.fr/blois/spectacles/danse/le-lac-des-cygnes-international-festival-ballet-paris-et-tournee-1574914_A",
+      "via": "web",
+      "found": "2026-12-20",
+      "verified": "2026-12-20",
+      "status": "ok"
+    },
+    {
+      "id": "spectacle-casse-noisette-orleans-2027-01-02",
+      "type": "spectacle",
+      "title": "« Casse-Noisette » au Zénith d'Orléans",
+      "summary": "Représentation du ballet en tournée le samedi 2 janvier, 20h.",
+      "start": "2027-01-02",
+      "end": null,
+      "time": null,
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "city": "Orléans",
+      "region": "Centre-Val de Loire",
+      "venue": "Zénith d'Orléans",
+      "styles": [
+        "classique"
+      ],
+      "level": null,
+      "price": null,
+      "free": null,
+      "organizer": "Tournée Casse-Noisette",
+      "url": "https://www.fnacspectacles.com/cityd/orleans-1679/classique-danse-195/",
+      "via": "web",
+      "found": "2026-12-20",
+      "verified": "2026-12-20",
+      "status": "ok"
+    },
+    {
+      "id": "spectacle-bleu-compagnie-l-ephemere-2027-01-30",
+      "type": "spectacle",
+      "title": "Spectacle dansé « BLEU », Compagnie L'Éphémère",
+      "summary": "Danseurs, musiciens et chanteurs traversés par la couleur bleue, 20h30.",
+      "start": "2027-01-30",
+      "end": null,
+      "time": null,
+      "rrule": null,
+      "deadline": null,
+      "deadline_label": null,
+      "city": "Orléans",
+      "region": "Centre-Val de Loire",
+      "venue": "rue René Berthelot",
+      "styles": [
+        "classique"
+      ],
+      "level": null,
+      "price": null,
+      "free": null,
+      "organizer": "Compagnie L'Éphémère",
+      "url": "https://www.helloasso.com/associations/compagnie-l-ephemere/evenements/spectacle-danse-bleu",
+      "via": "web",
+      "found": "2026-12-20",
+      "verified": "2026-12-20",
       "status": "ok"
     }
   ]
