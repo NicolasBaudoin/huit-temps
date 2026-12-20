@@ -5209,7 +5209,7 @@
       "deadline_label": "Candidatures Danish International Ballet",
       "via": "web",
       "found": "2026-11-27",
-      "verified": "2026-11-27",
+      "verified": "2026-12-20",
       "status": "ok",
       "id": "audition-danish-international-ballet-2027",
       "type": "audition",
@@ -5705,7 +5705,7 @@
       "time": "14h (heure d’Helsinki)",
       "rrule": null,
       "deadline": "2026-12-20",
-      "deadline_label": "Candidature avec vidéos avant le 20 décembre",
+      "deadline_label": "Candidature en ligne avant 23h59 (heure finlandaise)",
       "venue": "Opéra national de Finlande",
       "styles": [
         "classique",
@@ -5724,7 +5724,7 @@
       "url": "https://balletplaces.com/auditions/finnish-national-ballet-audition-23-january-2027/",
       "via": "web",
       "found": "2026-12-03",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "status": "ok"
     },
     {
@@ -5917,7 +5917,7 @@
       "url": "https://hquality.fr/battle-1vs1/",
       "via": "web",
       "found": "2026-12-03",
-      "verified": "2026-12-14",
+      "verified": "2026-12-20",
       "status": "ok"
     },
     {
@@ -7741,7 +7741,7 @@
     {
       "type": "battle",
       "title": "C.U.B, Contest Underground Battle",
-      "summary": "Battle organisé par l’association MultiFa 7 au CCM Jean Gagnant.",
+      "summary": "Battle hip-hop organisé par l’association MultiFa 7 au CCM Jean Gagnant, avec DJ Beat Soul. Gratuit et ouvert à tous les danseurs, amateurs comme confirmés.",
       "start": "2027-01-30",
       "end": "2027-01-30",
       "time": "14h-18h",
@@ -7755,13 +7755,13 @@
         "hip-hop"
       ],
       "level": null,
-      "price": null,
-      "free": null,
+      "price": "Gratuit",
+      "free": true,
       "organizer": "MultiFa 7",
-      "url": "https://en.visitlimousin.com/stay/events-in-haute-vienne/haute-vienne-events-calendar-in-limousin/c-u-b-contest-underground-battle-limoges-en-6173907",
+      "url": "https://centresculturels.limoges.fr/agenda/cub",
       "via": "web",
       "found": "2026-12-13",
-      "verified": "2026-12-13",
+      "verified": "2026-12-20",
       "status": "ok",
       "id": "battle-cub-limoges-2027-01-30"
     },
